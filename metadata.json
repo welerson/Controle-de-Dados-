@@ -1,0 +1,5 @@
+{
+  "name": "Gestão de Atividades - Segurança Pública",
+  "description": "Aplicativo para registro ágil de atividades de agentes de segurança, com dashboard administrativo para relatórios e análise de dados (Raio-X).",
+  "requestFramePermissions": []
+}
